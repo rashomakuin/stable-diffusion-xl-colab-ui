@@ -1,11 +1,11 @@
 {
     "keyname_to_url": {
-        "reedXXX_illustrious_v13": "https://civitai.com/api/download/models/2905827?type=Model&format=SafeTensor&size=pruned&fp=fp16",
-        "waiIllustriousHSWQ_v170Base": "https://civitai.com/api/download/models/3029789?fileId=2908607"
+        "waiIllustriousSDXL_v170": "https://huggingface.co/LyliaEngine/waiIllustriousSDXL_v170/resolve/main/waiIllustriousSDXL_v170.safetensors",
+        "REED_XXXX_illustrious_SDXL_v40pro": "https://huggingface.co/mfiscela/REED_XXXX_illustrious_SDXL_V4.0_PRO/resolve/main/REED_XXXX_illustrious_SDXL_v40pro.safetensors"
     },
     "url_to_keyname": {
-        "https://civitai.com/api/download/models/2905827?type=Model&format=SafeTensor&size=pruned&fp=fp16": "reedXXX_illustrious_v13",
-        "https://civitai.com/api/download/models/3029789?fileId=2908607": "waiIllustriousHSWQ_v170Base"
+        "https://huggingface.co/LyliaEngine/waiIllustriousSDXL_v170/resolve/main/waiIllustriousSDXL_v170.safetensors": "waiIllustriousSDXL_v170",
+        "https://huggingface.co/mfiscela/REED_XXXX_illustrious_SDXL_V4.0_PRO/resolve/main/REED_XXXX_illustrious_SDXL_v40pro.safetensors": "REED_XXXX_illustrious_SDXL_v40pro"
     },
     "hugging_face": []
 }
