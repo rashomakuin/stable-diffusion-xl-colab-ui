@@ -146,7 +146,7 @@ def run(values_in_list, hf_token, civit_token, ui, seed_list, dictionary, widget
             main.pipeline.vae = vae
 
     # Xformer, generator, and safety checker
-    main.pipeline.enable_xformers_memory_efficient_attention()
+    # main.pipeline.enable_xformers_memory_efficient_attention()
     generator = torch.Generator("cpu").manual_seed(generator_seed)
     main.pipeline.safety_checker = None
 
