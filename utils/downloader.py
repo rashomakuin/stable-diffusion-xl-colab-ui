@@ -152,14 +152,21 @@ def download(url, type, hf_token="", civit_token="", key=None, tqdm_bool=True, w
         file_total_size = int(download_req.headers.get("content-length", 0))
         
         # Get the filename
+        if download_req.status_code != 200:
+            return ""
+
+        # Get the filename
+        base_name = os.path.basename(url.split("?")[0])
+        fallback_name = base_name if base_name.endswith(".safetensors") else base_name + ".safetensors"
+
         if filename_content_disposition:
             filename_find = re.search(r"filename=['\"]?([^'\"]+)['\"]?", filename_content_disposition)
             if filename_find:
                 download_filename = sanitize_filename(filename_find.group(1))
             else:
-                download_filename = sanitize_filename(os.path.basename(url) + ".safetensors") 
+                download_filename = sanitize_filename(fallback_name)
         else:
-            download_filename = sanitize_filename(os.path.basename(url) + ".safetensors")
+            download_filename = sanitize_filename(fallback_name)
 
         full_path = f"{download_folder}/{download_filename}"
 
