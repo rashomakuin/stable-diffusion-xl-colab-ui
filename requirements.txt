@@ -1,14 +1,10 @@
 diffusers
 transformers
 accelerate
-opencv-python
-peft
-tqdm
 huggingface_hub
+safetensors
 compel==2.0.3
-controlnet-aux-openpose-fix
 ipycanvas
 ipywidgets==7.7.1
-xformers
 pillow
-new-basicsr
+tqdm
